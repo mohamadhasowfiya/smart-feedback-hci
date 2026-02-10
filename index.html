@@ -1,29 +1,48 @@
-<div class="container">
-    <h2>College Feedback</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart College Feedback</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <label>Student Name</label>
-    <input type="text" id="studentName" placeholder="Enter your name">
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <label>Select Subject</label>
-    <select id="subject">
-        <option value="">-- Select Subject --</option>
-        <option>HCI</option>
-        <option>AI</option>
-        <option>Web Technology</option>
-        <option>Data Structures</option>
-    </select>
+<body>
 
-    <label>Rate the Subject (1-5)</label>
-    <div class="ratings">
-        <button onclick="setRating(1)">1</button>
-        <button onclick="setRating(2)">2</button>
-        <button onclick="setRating(3)">3</button>
-        <button onclick="setRating(4)">4</button>
-        <button onclick="setRating(5)">5</button>
+    <div class="container">
+        <h2>College Feedback</h2>
+
+        <label>Student Name</label>
+        <input type="text" id="studentName" placeholder="Enter your name">
+
+        <label>Select Subject</label>
+        <select id="subject">
+            <option value="">-- Select Subject --</option>
+            <option>HCI</option>
+            <option>AI</option>
+            <option>Web Technology</option>
+            <option>Data Structures</option>
+        </select>
+
+        <label>Rate the Subject (1-5)</label>
+        <div class="ratings">
+            <button onclick="setRating(1)">1</button>
+            <button onclick="setRating(2)">2</button>
+            <button onclick="setRating(3)">3</button>
+            <button onclick="setRating(4)">4</button>
+            <button onclick="setRating(5)">5</button>
+        </div>
+
+        <button class="submit-btn" onclick="submitFeedback()">Submit Feedback</button>
+
+        <div class="message" id="message"></div>
+        <div class="dashboard" id="dashboard"></div>
     </div>
 
-    <button class="submit-btn" onclick="submitFeedback()">Submit Feedback</button>
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
 
-    <div class="message" id="message"></div>
-    <div class="dashboard" id="dashboard"></div>
-  </div>
+</body>
+    </html>
